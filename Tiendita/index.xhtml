@@ -1,0 +1,333 @@
+<meta charset="UTF-8">
+<title>Tiendita Basic</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+<div class="tienda-shop-page">
+
+    <div class="shop-header">
+        <h1>TIENDITA BASIC</h1>
+    </div>
+
+    <div class="wrapper">
+
+        <div class="sidebar">
+
+            <h3>
+                <i class="fa-solid fa-filter"></i>
+                Filtros
+            </h3>
+
+            <div class="filter-item active" data-filter="todos">
+                <i class="fa-solid fa-tag"></i>
+                Todos
+            </div>
+
+            <div class="filter-item" data-filter="perros">
+                <i class="fa-solid fa-dog"></i>
+                Perros
+            </div>
+
+            <div class="filter-item" data-filter="gatos">
+                <i class="fa-solid fa-cat"></i>
+                Gatos
+            </div>
+
+            <div class="filter-item" data-filter="temporada">
+                <i class="fa-solid fa-box"></i>
+                Temporada
+            </div>
+
+            <h3>
+                <i class="fa-solid fa-cart-shopping"></i>
+                Carrito
+            </h3>
+
+            <ul id="cart"></ul>
+
+            <p id="sum" class="total"></p>
+
+        </div>
+
+        <div class="products">
+
+            <h2>Productos de temporada</h2>
+
+            <div class="product-container">
+
+                <div class="product" data-category="temporada">
+
+                    <img src="https://www.almacenesla13.com/cdn/shop/files/termo-12-litros-negro-novum_1.jpg?v=1742570483&amp;width=600" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>Termo - Negro</h4>
+
+                    <span class="price">$37.245</span>
+
+                    <button class="add" data-id="0">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="temporada">
+
+                    <img src="https://estra.vtexassets.com/arquivos/ids/185882/4-1052991_1.png.png?v=638768649985070000" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>Termo - Rosado</h4>
+
+                    <span class="price">$37.245</span>
+
+                    <button class="add" data-id="1">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="temporada">
+
+                    <img src="https://novum.com.co/cdn/shop/files/13_2ec4fa19-34d7-4387-91ee-1a03cf3daf54_750x.png?v=1730519999" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>Termo - Azul</h4>
+
+                    <span class="price">$37.245</span>
+
+                    <button class="add" data-id="2">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="temporada">
+
+                    <img src="https://media.falabella.com/falabellaCO/146087957_01/w=1500,h=1500,fit=cover" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>Termo - Café</h4>
+
+                    <span class="price">$37.245</span>
+
+                    <button class="add" data-id="3">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <h2>Línea de mascotas</h2>
+
+            <div class="product-container">
+
+                <div class="product" data-category="perros">
+
+                    <img src="https://basicfarm.com/wp-content/uploads/2023/09/DentyFarm-1.jpg" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>DENTYFARM</h4>
+
+                    <span class="price">$12.994</span>
+
+                    <button class="add" data-id="4">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="perros">
+
+                    <img src="https://basicfarm.com/wp-content/uploads/2023/09/DentyFarm-1.jpg" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>DENTYFARM</h4>
+
+                    <span class="price">$20.167</span>
+
+                    <button class="add" data-id="5">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="perros">
+
+                    <img src="https://basicfarm.com/wp-content/uploads/2022/05/basicfresh.png" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>BASIC FRESH</h4>
+
+                    <span class="price">$13.158</span>
+
+                    <button class="add" data-id="6">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="perros">
+
+                    <img src="https://basicfarm.com/wp-content/uploads/2024/05/orenda-paw_3calendula.jpg" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>Orenda PAW BÁLSAMO</h4>
+
+                    <span class="price">$19.500</span>
+
+                    <button class="add" data-id="7">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="perros">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTLKMTVbO3I0v_eKjNQ5h45wTbmAmR0qC0YO7TfaVTZcVJqrfo0ZDrxT37bexaE-SfGD5UwjXyANibe8lautnbDtBP208GwjYBwtuYW5jRHsLKxjn_-nMEoHw" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>Orenda SOLUCIÓN ÓTICA</h4>
+
+                    <span class="price">$24.628</span>
+
+                    <button class="add" data-id="8">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="gatos">
+
+                    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQh1M4369i4I-Y90T9dzEKY9rTga2QNYZkMmafP3fbcUOPRRWH0Sx3ltm_i1eRytVPvQ--_FMIyHKQU9NEtV8TfJ0d7MPwSAKdYxpneagHy7Q0UXtsPgZt0Gg" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>Baxidin Champú</h4>
+
+                    <span class="price">$29.200</span>
+
+                    <button class="add" data-id="9">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="gatos">
+
+                    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQh1M4369i4I-Y90T9dzEKY9rTga2QNYZkMmafP3fbcUOPRRWH0Sx3ltm_i1eRytVPvQ--_FMIyHKQU9NEtV8TfJ0d7MPwSAKdYxpneagHy7Q0UXtsPgZt0Gg" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>OTOFARM</h4>
+
+                    <span class="price">$18.526</span>
+
+                    <button class="add" data-id="10">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="gatos">
+
+                    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQh1M4369i4I-Y90T9dzEKY9rTga2QNYZkMmafP3fbcUOPRRWH0Sx3ltm_i1eRytVPvQ--_FMIyHKQU9NEtV8TfJ0d7MPwSAKdYxpneagHy7Q0UXtsPgZt0Gg" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>OTOCURE</h4>
+
+                    <span class="price">$28.512</span>
+
+                    <button class="add" data-id="11">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+                <div class="product" data-category="gatos">
+
+                    <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQh1M4369i4I-Y90T9dzEKY9rTga2QNYZkMmafP3fbcUOPRRWH0Sx3ltm_i1eRytVPvQ--_FMIyHKQU9NEtV8TfJ0d7MPwSAKdYxpneagHy7Q0UXtsPgZt0Gg" loading="lazy">
+
+                    <button class="heart">
+                        <i class="fas fa-heart"></i>
+                    </button>
+
+                    <h4>Orenda Solución Ótica Limpiadora</h4>
+
+                    <span class="price">$19.743</span>
+
+                    <button class="add" data-id="12">
+                        <i class="fa-solid fa-cart-plus"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="cart-modal" class="cart-modal hidden">
+
+        <div class="cart-modal-content">
+
+            <h3>Carrito de Compras</h3>
+
+            <ul id="cart-list-modal"></ul>
+
+            <p id="cart-total-modal"></p>
+
+            <div class="cart-modal-buttons">
+
+                <button id="continue-shopping">
+                    Seguir Comprando
+                </button>
+
+                <button id="finish-purchase">
+                    Terminar Compra
+                </button>
+
+            </div>
+
+            <span id="close-modal" class="cart-close">×</span>
+
+        </div>
+            <script src="script.js"></script>
+    </div>
+
+</div>
